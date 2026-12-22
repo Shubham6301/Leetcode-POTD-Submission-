@@ -5,8 +5,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Shubham6301/Leetcode-POTD-Submission-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shubham6301/Leetcode-POTD-Submission-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Shubham6301/Leetcode-POTD-Submission-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shubham6301/Leetcode-POTD-Submission-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shubham6301/Leetcode-POTD-Submission-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shubham6301/Leetcode-POTD-Submission-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shubham6301/Leetcode-POTD-Submission-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
